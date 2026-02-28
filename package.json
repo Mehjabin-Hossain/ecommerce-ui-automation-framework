@@ -1,0 +1,29 @@
+{
+  "name": "ecommerce-ui-automation-framework",
+  "version": "1.0.0",
+  "description": "Professional Playwright TypeScript UI automation framework for the Sauce Demo e-commerce application.",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report",
+    "codegen": "playwright codegen https://www.saucedemo.com/"
+  },
+  "keywords": [
+    "playwright",
+    "typescript",
+    "automation",
+    "sqa",
+    "testing",
+    "page-object-model"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.52.0",
+    "@types/node": "^22.15.18",
+    "dotenv": "^16.5.0",
+    "typescript": "^5.8.3"
+  }
+}
